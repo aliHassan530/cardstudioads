@@ -1,0 +1,17 @@
+{
+  "routes": [
+    {
+      "src": "/app-ads.txt",
+      "dest": "/app-ads.txt",
+      "headers": {
+        "Content-Type": "text/plain; charset=utf-8"
+      }
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
